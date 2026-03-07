@@ -29,13 +29,11 @@ I actively practice **DSA**, explore **backend development**, and work on projec
 ---
 
 ## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=powel29&theme=shadow_green&no-frame=false&no-bg=true&margin-w=4)
-
+![Trophies](https://github-profile-trophy.vercel.app/?username=powel29&theme=shadow_green&no-frame=true&margin-w=10)
 ---
 
 ### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=powel29&limit=5&theme=dark&combine_all_yearly_contributions=true)
-
+![Top Repo](https://github-contributor-stats.vercel.app/api?username=powel29&limit=5&theme=shadow_green&combine_all_yearly_contributions=true)
 ---
 
 ![](https://visitcount.itsvg.in/api?id=powel29&icon=0&color=0)
