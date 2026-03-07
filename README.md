@@ -19,25 +19,5 @@ I actively practice **DSA**, explore **backend development**, and work on projec
 
 ---
 
-# 📊 GitHub Stats
-![](https://github-readme-stats.vercel.app/api?username=powel29&theme=shadow_green&hide_border=false&include_all_commits=false&count_private=false)
-
-![](https://nirzak-streak-stats.vercel.app/?user=powel29&theme=shadow_green&hide_border=false)
-
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=powel29&theme=shadow_green&hide_border=false&layout=compact)
-
----
-
-## 🏆 GitHub Trophies
-![Trophies](https://github-profile-trophy.vercel.app/?username=powel29&theme=shadow_green&no-frame=true&margin-w=10)
----
-
-### 🔝 Top Contributed Repo
-![Top Repo](https://github-contributor-stats.vercel.app/api?username=powel29&limit=5&theme=shadow_green&combine_all_yearly_contributions=true)
----
-
-![](https://visitcount.itsvg.in/api?id=powel29&icon=0&color=0)
-
-
 # 🌐 Socials
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://www.instagram.com/powellewis29/)  [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/powel-lawrence-lewis-2a300225a/)  [![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:powellewis29@gmail.com)
