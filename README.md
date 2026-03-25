@@ -1,4 +1,4 @@
-## 👋 About Me
+##👋 About Me
 
 Hi, I'm **Powel Lawrence Lewis** — a passionate developer focused on **Data Structures & Algorithms, Full-Stack Web Development, and Database Systems**.
 
